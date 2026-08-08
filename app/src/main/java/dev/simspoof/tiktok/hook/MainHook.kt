@@ -55,6 +55,7 @@ class MainHook : IXposedHookLoadPackage {
 
         hookTelephonyManager(lpparam.classLoader)
         hookSubscriptionManager(lpparam.classLoader)
+        NativeDownloadHook.install(lpparam.classLoader)
         if (cfg.spoofLocale) hookLocale(lpparam.classLoader)
     }
 

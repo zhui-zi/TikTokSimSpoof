@@ -25,7 +25,10 @@
 - 🔒 **Optional subscriber spoofing** — Line 1 Number and IMSI for deeper fingerprint masking
 - 🌐 **Optional locale spoofing** — hooks `Locale.getDefault()` alongside SIM data
 - 📦 **Scoped to TikTok only** — hooks are injected exclusively into TikTok's process, nothing else is affected
-- ⚡ **Zero performance impact** — pure method hooks, no background services
+- 🎬 **Native watermark-free downloads** — replaces TikTok's own save action in-process without opening this app
+- 📥 **Full-length downloads** — keeps TikTok's native downloader and requests the clean, non-transcoded source
+- ✂️ **No generated TikTok outro** — disables the watermark/transcode path that adds TikTok branding
+- ⚡ **Zero persistent background work** — all changes are method hooks inside TikTok's process
 
 ---
 
@@ -65,6 +68,12 @@ APK will be at `app/build/outputs/apk/release/app-release.apk`
 ---
 
 ## 🚀 Usage
+
+### Video downloader
+
+Use TikTok normally and tap its built-in **Save video** action. The module changes the native download configuration inside TikTok, so TikTok keeps its own UI, progress, filename, and save location. The SIM Spoof app is not opened during a download.
+
+The hook requests TikTok's clean source instead of its watermark/transcode output. This also avoids the generated TikTok logo outro and leaves long-video transfer to TikTok's native downloader. Force-stop TikTok after installing or updating the module. Save only videos you are authorized to download.
 
 ### Quick start — preset
 1. Open **SIM Spoof**
