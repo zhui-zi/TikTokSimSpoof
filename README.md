@@ -3,7 +3,7 @@
 <img src="https://img.shields.io/badge/Platform-Android%208.1%2B-brightgreen?style=flat-square&logo=android" />
 <img src="https://img.shields.io/badge/LSPosed-Required-blue?style=flat-square" />
 <img src="https://img.shields.io/badge/Language-Kotlin-orange?style=flat-square&logo=kotlin" />
-<img src="https://img.shields.io/badge/License-MITNC--1.0-lightgrey?style=flat-square" />
+<img src="https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square" />
 <img src="https://img.shields.io/badge/Root-Required-red?style=flat-square" />
 
 # 📡 TikTok SIM Spoof
@@ -277,8 +277,6 @@ TikTokSimSpoof/
 ---
 
 ## 📄 License
-
-Original contributions by zhui-zi use [MITNC-1.0](LICENSE). The upstream code retains its original license.
 
 ```
 MIT License — Copyright (c) 2025 itachicoders
